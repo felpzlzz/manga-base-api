@@ -21,3 +21,7 @@ Thumbs.db
 # Arquivos temporários
 tmp/
 temp/
+
+# Relatórios e resultados do Playwright
+test-results/
+playwright-report/

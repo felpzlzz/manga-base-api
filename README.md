@@ -306,3 +306,84 @@ curl -X DELETE http://localhost:8081/api/v1/mangas/1 \
 ## Licença
 
 MIT License
+
+## Testes Automatizados (Playwright)
+
+O projeto utiliza o Playwright para automatizar e validar o processo de cadastro de novos usuários na Manga Base API.
+
+### Tecnologias utilizadas nos testes
+
+- **Playwright** - Framework de automação de testes.
+- **TypeScript** - Linguagem utilizada para escrever os testes.
+- **Chromium** - Navegador baseado no Chrome.
+- **Firefox** - Navegador Firefox.
+- **WebKit** - Motor utilizado pelo Safari.
+
+### Estrutura dos testes
+
+```text
+manga-base-api/
+├── tests/
+│   └── cadastro.spec.ts
+├── playwright.config.ts
+├── test-results/
+└── package.json
+```
+
+### Cenário automatizado
+
+O teste `cadastro.spec.ts` realiza a automação do cadastro de um novo usuário na aplicação Manga Base, verificando o funcionamento do processo.
+
+### Como executar os testes
+
+1. Instale as dependências:
+
+```bash
+npm install
+```
+
+2. Inicie o servidor da API em um terminal:
+
+```bash
+node server.js
+```
+
+3. Em outro terminal, execute os testes:
+
+```bash
+npx playwright test
+```
+
+### Executar os testes em modo visual
+
+Para acompanhar a execução dos testes no navegador Chromium:
+
+```bash
+npx playwright test --project=chromium --headed
+```
+
+### Gerar relatório HTML
+
+Para gerar o relatório visual:
+
+```bash
+npx playwright test --reporter=html
+```
+
+Para abrir o relatório:
+
+```bash
+npx playwright show-report
+```
+
+### Resultado dos testes
+
+Os testes foram executados nos três navegadores configurados:
+
+| Navegador | Resultado |
+|---|---|
+| Chromium | Aprovado |
+| Firefox | Aprovado |
+| WebKit | Aprovado |
+
+**Resultado final: 3 testes aprovados e nenhum teste com falha.**
