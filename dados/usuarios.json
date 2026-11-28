@@ -178,5 +178,95 @@
     "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
     "created_at": "2026-11-27T23:59:42.846Z",
     "updated_at": "2026-11-27T23:59:42.846Z"
+  },
+  {
+    "id": 21,
+    "nome": "Usuario Teste",
+    "email": "teste1795826091193@example.com",
+    "nome_usuario": "teste1795826091193",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-28T00:34:52.509Z",
+    "updated_at": "2026-11-28T00:34:52.509Z"
+  },
+  {
+    "id": 22,
+    "nome": "Usuario Teste",
+    "email": "teste1795826092527@example.com",
+    "nome_usuario": "teste1795826092527",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-28T00:34:54.165Z",
+    "updated_at": "2026-11-28T00:34:54.165Z"
+  },
+  {
+    "id": 23,
+    "nome": "Usuario Teste",
+    "email": "teste1795826091109@example.com",
+    "nome_usuario": "teste1795826091109",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-28T00:34:54.874Z",
+    "updated_at": "2026-11-28T00:34:54.874Z"
+  },
+  {
+    "id": 24,
+    "nome": "Usuario Teste",
+    "email": "teste1795826865814@example.com",
+    "nome_usuario": "teste1795826865814",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-28T00:47:47.220Z",
+    "updated_at": "2026-11-28T00:47:47.220Z"
+  },
+  {
+    "id": 25,
+    "nome": "Usuario Teste",
+    "email": "teste1795826867214@example.com",
+    "nome_usuario": "teste1795826867214",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-28T00:47:48.886Z",
+    "updated_at": "2026-11-28T00:47:48.886Z"
+  },
+  {
+    "id": 26,
+    "nome": "Usuario Teste",
+    "email": "teste1795826865711@example.com",
+    "nome_usuario": "teste1795826865711",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-28T00:47:49.381Z",
+    "updated_at": "2026-11-28T00:47:49.381Z"
+  },
+  {
+    "id": 27,
+    "nome": "Usuario Teste",
+    "email": "teste1795826875740@example.com",
+    "nome_usuario": "teste1795826875740",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-28T00:47:56.630Z",
+    "updated_at": "2026-11-28T00:47:56.630Z"
+  },
+  {
+    "id": 28,
+    "nome": "Usuario Teste",
+    "email": "teste1795826889142@example.com",
+    "nome_usuario": "teste1795826889142",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-28T00:48:10.059Z",
+    "updated_at": "2026-11-28T00:48:10.059Z"
+  },
+  {
+    "id": 29,
+    "nome": "Usuario Teste",
+    "email": "teste1795826889215@example.com",
+    "nome_usuario": "teste1795826889215",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-28T00:48:10.588Z",
+    "updated_at": "2026-11-28T00:48:10.588Z"
+  },
+  {
+    "id": 30,
+    "nome": "Usuario Teste",
+    "email": "teste1795826890761@example.com",
+    "nome_usuario": "teste1795826890761",
+    "senha": "df1712ebcdbc94149c4f6ab8a497a74cac41a7c7fdcf6660e9ac70298831eeee",
+    "created_at": "2026-11-28T00:48:12.290Z",
+    "updated_at": "2026-11-28T00:48:12.290Z"
   }
 ]
